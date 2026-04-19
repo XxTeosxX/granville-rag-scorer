@@ -1,0 +1,7 @@
+[project]
+name = "scoring-service"
+version = "0.1.0"
+description = "A demostration of scoring service using python (xllm)"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
