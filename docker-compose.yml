@@ -1,0 +1,9 @@
+services:
+  scorer:
+    build: .
+    ports: ["8000:8000"]
+    volumes: ["scorer_data:/app/data"]
+    restart: unless-stopped
+
+volumes:
+  scorer_data:
