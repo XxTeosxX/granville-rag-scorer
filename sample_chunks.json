@@ -1,0 +1,74 @@
+{
+  "chunks": [
+    {
+      "chunk_id": "chunk-001",
+      "text": "interest rates bonds market central bank federal reserve monetary policy inflation",
+      "title": "Monetary Policy Overview",
+      "category": "macroeconomics",
+      "tags": ["interest-rates", "bonds", "federal-reserve"],
+      "source": "federal-reserve-report-2026",
+      "timestamp": "2026-03-15T00:00:00Z"
+    },
+    {
+      "chunk_id": "chunk-002",
+      "text": "equity valuation price earnings ratio dividend yield market capitalization stock analysis",
+      "title": "Equity Valuation Methods",
+      "category": "finance",
+      "tags": ["equity", "valuation", "stocks"],
+      "source": "financial-analysis-quarterly",
+      "timestamp": "2026-01-10T00:00:00Z"
+    },
+    {
+      "chunk_id": "chunk-003",
+      "text": "credit risk default probability loan portfolio bank stress test Basel III capital requirements",
+      "title": "Credit Risk Assessment Framework",
+      "category": "risk-management",
+      "tags": ["credit-risk", "default", "banking"],
+      "source": "risk-management-handbook",
+      "timestamp": "2025-11-20T00:00:00Z"
+    },
+    {
+      "chunk_id": "chunk-004",
+      "text": "retrieval augmented generation RAG pipeline vector database embedding semantic search",
+      "title": "RAG Architecture Patterns",
+      "category": "machine-learning",
+      "tags": ["rag", "embeddings", "vector-search"],
+      "source": "ml-engineering-blog",
+      "timestamp": "2026-02-28T00:00:00Z"
+    },
+    {
+      "chunk_id": "chunk-005",
+      "text": "portfolio diversification asset allocation rebalancing modern portfolio theory Sharpe ratio",
+      "title": "Portfolio Management Strategies",
+      "category": "investment",
+      "tags": ["portfolio", "diversification", "allocation"],
+      "source": "investment-strategy-guide",
+      "timestamp": "2025-09-05T00:00:00Z"
+    },
+    {
+      "chunk_id": "chunk-006",
+      "text": "inflation consumer price index purchasing power real interest rates deflation economic outlook"
+    },
+    {
+      "chunk_id": "chunk-007",
+      "text": "corporate bonds yield spread duration convexity fixed income credit rating investment grade"
+    },
+    {
+      "chunk_id": "chunk-008",
+      "text": "deterministic scoring multitoken ngram tokenizer inverted index frequency weighted rank combination"
+    },
+    {
+      "chunk_id": "chunk-009",
+      "text": "derivatives options futures hedging volatility implied volatility Black-Scholes pricing model",
+      "title": "Derivatives and Risk Hedging",
+      "category": "derivatives",
+      "tags": ["options", "futures", "hedging"],
+      "source": "derivatives-trading-manual",
+      "timestamp": "2025-06-12T00:00:00Z"
+    },
+    {
+      "chunk_id": "chunk-010",
+      "text": "natural language processing text classification named entity recognition transformer BERT financial news"
+    }
+  ]
+}
